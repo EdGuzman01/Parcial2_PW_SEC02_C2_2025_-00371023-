@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "1",
+    "name": "Juan Pérez",
+    "gender": "male",
+    "balance": 1500.75,
+    "isActive": true
+  },
+  {
+    "_id": "2",
+    "name": "María García",
+    "gender": "female",
+    "balance": 2300.50,
+    "isActive": true
+  },
+  {
+    "_id": "3",
+    "name": "Carlos López",
+    "gender": "male",
+    "balance": 800.25,
+    "isActive": false
+  },
+  {
+    "_id": "4",
+    "name": "Ana Martínez",
+    "gender": "female",
+    "balance": 3200.00,
+    "isActive": true
+  },
+  {
+    "_id": "5",
+    "name": "Pedro Rodríguez",
+    "gender": "male",
+    "balance": 450.80,
+    "isActive": true
+  },
+  {
+    "_id": "6",
+    "name": "Laura Hernández",
+    "gender": "female",
+    "balance": 1750.30,
+    "isActive": true
+  },
+  {
+    "_id": "7",
+    "name": "Miguel Sánchez",
+    "gender": "male",
+    "balance": 2900.45,
+    "isActive": false
+  },
+  {
+    "_id": "8",
+    "name": "Sofía Díaz",
+    "gender": "female",
+    "balance": 1250.90,
+    "isActive": true
+  }
+]
